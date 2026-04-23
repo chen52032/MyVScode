@@ -1,0 +1,172 @@
+{
+    "[xml]": {
+
+    },
+    "[ass]": {},
+    "subtitleReader.showDialogueLineNumber": false,
+    "subtitleReader.autoOpen": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.saveFileBeforeRun": true,
+    "editor.lineNumbers": "on",
+    "vim.commandLineModeKeyBindings": [
+
+    ],
+    "remote.SSH.remotePlatform": {
+        "192.168.133.128": "linux"
+    },
+    "makefile.configureOnOpen": true,
+
+    
+  // 文件树缩进
+  "workbench.tree.indent": 20,
+  "workbench.tree.renderIndentGuides": "always",
+   "workbench.tree.indentGuidesStrokeWidth": 1,
+  
+  // 文件树颜色
+  
+  "workbench.colorCustomizations": {
+    // 文件树背景色
+    "tree.indentGuidesStroke": "#569cd6",           // 缩进引导线颜色
+    "tree.inactiveIndentGuidesStroke": "#757575",   // 非激活窗口时的引导线颜色
+    
+    // 列表项（文件/文件夹）颜色
+    "list.hoverBackground": "#2a2d32",              // 鼠标悬停背景色
+    "list.hoverForeground": "#ffffff",              // 鼠标悬停前景色
+    "list.activeSelectionBackground": "#04395e",    // 选中项背景色（焦点窗口）
+    "list.activeSelectionForeground": "#ffffff",    // 选中项前景色
+    "list.inactiveSelectionBackground": "#37373d",  // 选中项背景色（非焦点窗口）
+    "list.focusBackground": "#062f4a",              // 键盘焦点项背景色
+    "list.focusForeground": "#ffffff",              // 键盘焦点项前景色
+    
+    // 文件/文件夹图标颜色（需要图标主题支持）
+    "list.deemphasizedForeground": "#8c8c8c",       // 忽略的文件（如 .gitignore 中的）颜色
+},
+"github.copilot.chat.rateLimitAutoSwitchToAuto": true,
+"files.autoGuessEncoding": true,
+"files.autoSave": "afterDelay",
+"editor.smoothScrolling": true,
+"workbench.list.smoothScrolling": true,
+"terminal.integrated.smoothScrolling": true,
+"editor.cursorBlinking": "smooth",
+"editor.cursorSmoothCaretAnimation": "on",
+"editor.mouseWheelZoom": true,
+"window.dialogStyle": "custom",
+"debug.allowBreakpointsEverywhere": true,
+"debug.showBreakpointsInOverviewRuler": true,
+"workbench.iconTheme": "material-icon-theme",
+"debug.breakpointsView.presentation": "tree",
+"editor.quickSuggestions": {
+
+
+    "other": "on",
+    "comments": "on",
+    "strings": "on"
+},
+"search.searchView.keywordSuggestions": true,
+"editor.acceptSuggestionOnEnter": "smart",
+"editor.suggest.preview": true,
+"editor.suggest.snippetsPreventQuickSuggestions": false,
+"editor.suggestSelection": "recentlyUsed",
+// vim
+"vim.useSystemClipboard": true,
+"vim.insertModeKeyBindings": [
+        {
+            "before": ["j", "j"],
+            "after": ["<Esc>"]      // 用 jj 退出插入模式
+        },
+        {
+            "before": ["<C-l>"],
+            "after": ["<Esc>","l","a"]
+        },
+        {
+            "before": ["<C-h>"],
+            "after": ["<Esc>","i"]
+        },
+        {
+            "before": ["<C-a>"],
+            "after": ["<Esc>","g","g","V","G"]      // Ctrl + a 选中全部文本
+        },
+        {
+            "before": ["<C-o>"],
+            "after": ["<Esc>","o"]      // Ctrl + a 选中全部文本
+        },
+        {
+            "before": ["<C-k>"],
+            "after": ["<Esc>","k","a"]      // Ctrl + a 选中全部文本
+        },
+        {
+            "before": ["<C-j>"],
+            "after": ["<Esc>","j","a"]      // Ctrl + a 选中全部文本
+        },
+    ],
+    "vim.operatorPendingModeKeyBindings": [
+        {
+            "before": ["<C-l>"],
+            "after": ["$"]
+        },
+        {
+            "before": ["<C-h>"],
+            "after": ["0"]
+        },
+    ],
+"vim.visualModeKeyBindings": [
+        {
+            "before": ["<C-l>"],
+            "after": ["$"]      // 用 jj 退出插入模式
+        },
+        {
+            "before": ["<c-h>"],
+            "after": ["0"]      // 用 jj 退出插入模式
+        },
+        {
+            "before": ["<C-a>"],
+            "after": ["<Esc>","g","g","V","G"]      // Ctrl + a 选中全部文本
+        }
+],
+"vim.normalModeKeyBindings": [
+        {
+            "before": ["<C-l>"],
+            "after": ["$"]      // 用 jj 退出插入模式
+        },
+        {
+            "before": ["<c-h>"],
+            "after": ["0"]      // 用 jj 退出插入模式
+        },
+        {
+            "before": ["<C-a>"],
+            "after": ["<Esc>","g","g","v","G"]      // Ctrl + a 选中全部文本
+        }
+    ],
+"vim.handleKeys": {   // ✅ 修正：handleKeys（原为 handlekeys）
+    // "<c-c>": false,   // 保留复制功能（而不是退出插入模式）
+    // "<c-v>": false,   // 保留粘贴功能
+    "<c-f>": false,   // 保留查找功能
+    "<c-a>": true,   // 保留全选
+    "<c-h>": true,    // vim开启此快捷键
+    "<c-l>": true,    // vim开启此快捷键
+    "<c-s>": false,   // 保留保存
+},
+"remote.SSH.useLocalServer": true,
+"launch": {
+    "configurations": [
+    
+    ]
+},
+"terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+"editor.fontFamily": "JetBrainsMono Nerd Font",
+"terminal.integrated.enableImages": true,
+"terminal.integrated.mouseWheelZoom": true,
+"terminal.integrated.gpuAcceleration": "off"
+// "editor.fontFamily": "JetBrainsMono Nerd Font, Consolas, 'Courier New', monospace",
+    // "terminal.integrated.profiles.windows": {
+    //     "MSYS2 UCRT": {
+    //         "path": "cmd.exe",
+    //         "args": [
+    //             "/c",
+    //             "C:\\msys64\\msys2_shell.cmd -defterm -here -no-start -ucrt64"
+    //         ]
+    //     }
+    // }
+}
